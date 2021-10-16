@@ -12,7 +12,9 @@ You can read the [composer documentation](https://getcomposer.org/download/) for
 
 -- Download the reikoframework from repository
 `$ composer create-project justalinko/reikoframework:dev-master`
+
 `$ cd reikoframework`
+
 `$ composer install`
 
 -- Configure the .env files.
